@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+}
+
+body{
+    background: url(../images/background2.gif);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+
+.navbar{
+    text-align: center;
+    background-color: gray;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.navigator{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 20px;
+}
+
+.navigator a{
+    text-decoration: none;
+    transition: all 0.2s ease-in-out;
+}
+
+.navigator a:hover{
+    transform: scale(0.9);
+}
+
+.logo{
+    position: absolute;
+    top: 20px;
+    left: 0;
+    width: 4rem;
+}
+
+.socials{
+    text-align: center;
+    margin: 40px 0;
+}
+
+.socials-container{
+    display: flex;
+    justify-content: space-evenly;
+    text-align: center;
+}
+
+.images{
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+    transition: all 0.2s ease-in-out;
+}
+
+.images:hover{
+    transform: scale(0.9);
+}
